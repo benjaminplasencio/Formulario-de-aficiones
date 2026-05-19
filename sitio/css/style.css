@@ -1,0 +1,25 @@
+.container {
+    margin: 30px auto;
+}
+
+.section-title {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    color: #000d19;
+    border-bottom: 1px solid #dee2e6;
+    padding-bottom: 5px;
+}
+
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.list-group-item .badge {
+    background-color: #007bff;
+    color: white;
+    font-size: 0.9em;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
